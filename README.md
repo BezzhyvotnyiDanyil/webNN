@@ -9,6 +9,8 @@
 4. Тай-Лунг
 5. Тигриця
 
+Посилання на додаток у Streamlit Cloud: https://a4to7nhyzlsbqebaxqqkmq.streamlit.app/
+
 # Демонстрація роботи
 ## Основне вікно
 ![Main Window](screenshots/SS_01.png)
