@@ -1,0 +1,11 @@
+venv/
+.venv/__pycache__/
+__pycache__/
+*.pyc
+
+.streamlit/secrets.toml
+
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
